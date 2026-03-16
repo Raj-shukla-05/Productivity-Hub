@@ -1,0 +1,65 @@
+:root {
+  /* Minimalist Space / Galaxy Theme */
+  --bg-color: #050816;
+  --bg-secondary: #0b1026;
+  --bg-tertiary: #0f172a;
+  
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  
+  --primary: #a855f7; /* Neon Purple */
+  --primary-hover: #9333ea;
+  --primary-light: rgba(168, 85, 247, 0.15);
+  
+  --secondary: #3b82f6; /* Cosmic Blue */
+  --accent: #ec4899; /* Soft Pink Glow */
+  --dark-purple: #1a1f3c; /* Dark Purple */
+  
+  --success: #10b981;
+  --success-bg: rgba(16, 185, 129, 0.15);
+  
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  
+  --border-color: rgba(255, 255, 255, 0.1); /* Border Glow */
+  --border-light: rgba(255, 255, 255, 0.05);
+  
+  --glass-panel: rgba(0, 0, 0, 0.1); /* Highly transparent background */
+  --glass-panel-hover: rgba(255, 255, 255, 0.05);
+  
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 40px rgba(0, 0, 0, 0.6); /* Card base */
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.8); /* Card hover */
+  --shadow-glow: 0 0 12px rgba(168, 85, 247, 0.6); /* Button hover */
+  
+  --radius-sm: 8px;
+  --radius-md: 12px; /* Button base radius */
+  --radius-lg: 18px; /* Card base radius */
+  --radius-xl: 24px;
+}
+
+[data-theme='light'] {
+  /* No light mode specified, but keeping safe defaults in case user toggles */
+  --bg-color: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  
+  --primary: #7e22ce;
+  --primary-hover: #6b21a8;
+  --primary-light: rgba(126, 34, 206, 0.1);
+  
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-light: rgba(0, 0, 0, 0.04);
+  
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 15px -3px rgba(126, 34, 206, 0.15);
+  --shadow-glow: 0 0 20px rgba(126, 34, 206, 0.2);
+}
